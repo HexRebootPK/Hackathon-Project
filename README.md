@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # License Sahulat
 
 A Streamlit chatbot that returns passages from a CSV knowledge base. It does not
@@ -46,3 +47,6 @@ Push the project, including `license_kb.csv`, to a Git repository; select
 `app.py` as the app entry point and deploy with Python 3.11. The platform
 installs dependencies from `requirements.txt`. Keep `.env` and
 `.streamlit/secrets.toml` out of version control.
+=======
+# Hackathon-Project
+>>>>>>> 08e842138488d3b4141f2463009673f6568f471d
